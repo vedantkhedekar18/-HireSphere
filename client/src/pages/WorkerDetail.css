@@ -1,0 +1,136 @@
+.worker-detail-grid {
+  display: grid;
+  grid-template-columns: 1.6fr 1fr;
+  gap: 24px;
+  margin-top: 16px;
+  align-items: flex-start;
+}
+.worker-detail-main {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+.worker-detail-side .request-card {
+  position: sticky;
+  top: 80px;
+}
+
+.back-link {
+  display: inline-block;
+  color: var(--muted);
+  font-size: 0.9rem;
+  margin-bottom: 8px;
+}
+.back-link:hover {
+  color: var(--brand);
+}
+
+.worker-hero {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+}
+.worker-avatar-lg {
+  width: 72px !important;
+  height: 72px !important;
+  font-size: 1.5rem !important;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+.info-grid > div {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.reviews-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.review-item {
+  border-bottom: 1px dashed var(--border);
+  padding-bottom: 14px;
+}
+.review-item:last-child {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+.availability {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.switch {
+  width: 44px;
+  height: 24px;
+  border-radius: 999px;
+  background: #cbd5e1;
+  border: 0;
+  padding: 0;
+  position: relative;
+  cursor: pointer;
+  transition: background 160ms ease;
+}
+.switch.on {
+  background: var(--brand);
+}
+.switch:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+.switch-thumb {
+  position: absolute;
+  top: 2px;
+  left: 2px;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: #ffffff;
+  transition: transform 160ms ease;
+  box-shadow: var(--shadow-sm);
+}
+.switch.on .switch-thumb {
+  transform: translateX(20px);
+}
+
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+  margin-bottom: 24px;
+}
+.stat-card {
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 16px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.stat-card strong {
+  font-size: 1.6rem;
+}
+
+@media (max-width: 900px) {
+  .worker-detail-grid {
+    grid-template-columns: 1fr;
+  }
+  .worker-detail-side .request-card {
+    position: static;
+  }
+  .stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

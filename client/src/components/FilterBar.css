@@ -1,0 +1,21 @@
+.filter-bar {
+  padding: 18px;
+}
+.filter-bar-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr auto;
+  gap: 12px;
+  align-items: end;
+}
+.filter-bar-reset .btn {
+  width: 100%;
+}
+
+@media (max-width: 768px) {
+  .filter-bar-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .filter-bar-reset {
+    grid-column: 1 / -1;
+  }
+}

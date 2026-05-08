@@ -1,0 +1,52 @@
+.cta-card {
+  background: var(--brand);
+  color: #ffffff;
+  border-radius: var(--radius-lg);
+  padding: 40px;
+  display: grid;
+  grid-template-columns: 1.4fr 1fr;
+  gap: 24px;
+  align-items: center;
+}
+.cta-card h2 {
+  color: #ffffff;
+  margin: 0 0 8px;
+}
+.cta-card .lead {
+  color: rgba(255, 255, 255, 0.86);
+  margin: 0;
+}
+.cta-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+}
+.cta-card .btn-primary {
+  background: #ffffff;
+  color: var(--brand-strong);
+}
+.cta-card .btn-primary:hover {
+  background: var(--brand-soft);
+  color: var(--brand-strong);
+}
+.cta-card .btn-outline {
+  background: transparent;
+  color: #ffffff;
+  border-color: rgba(255, 255, 255, 0.5);
+}
+.cta-card .btn-outline:hover {
+  background: rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+  border-color: #ffffff;
+}
+
+@media (max-width: 768px) {
+  .cta-card {
+    grid-template-columns: 1fr;
+    padding: 28px;
+  }
+  .cta-actions {
+    justify-content: flex-start;
+  }
+}

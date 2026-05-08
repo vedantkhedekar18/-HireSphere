@@ -1,0 +1,30 @@
+.predict-page .alert {
+  margin-bottom: 16px;
+}
+
+.predict-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.predict-fieldset {
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px;
+}
+
+.predict-fieldset legend {
+  font-weight: 700;
+  padding: 0 8px;
+}
+
+.predict-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 12px;
+}
+
+.predict-result {
+  margin-top: 16px;
+}
